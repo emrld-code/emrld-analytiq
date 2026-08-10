@@ -257,6 +257,8 @@
   .aud-card li::before {
     content: "✓"; position: absolute; left: 4px; color: var(--emerald); font-weight: 700;
   }
+  .aud-card li.footnote::before { content: none; }
+  .aud-card li.footnote { padding-left: 9px; color: var(--muted); font-size: 14px; }
 
   .price-card { display: flex; flex-direction: column; }
   .price-card-featured { background: var(--emerald-soft); border-color: var(--emerald); }
@@ -351,9 +353,9 @@
       <p class="hero-note"><b>No jargon. No false sign-ups.</b> Just a clear picture of what automation can do for you.</p>
     </div>
 
-    <div class="agent-card" aria-label="Example of AI agents working in the background">
+    <div class="agent-card" aria-label="Example of automated processes working in the background">
       <div class="agent-head">
-        <h3>Your agents working in the background</h3>
+        <h3>Automated processes working in the background</h3>
         <span class="live">Live</span>
       </div>
       <div class="task">
@@ -394,24 +396,25 @@
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">Who we help</span>
-      <h2>We specialise in helping solutions for 2 types of businesses</h2>
-      <p>Whether you want to integrate AI within your business or simply stop drowning in admin, the starting point is the same: a conversation in plain English.</p>
+      <h2>We specialise in delivering solutions for small and medium-sized businesses</h2>
+      <p>Businesses that want to modernise their operations or stop drowning in admin. The starting point is the same:</p>
+      <p>A conversation in plain English.</p>
     </div>
     <div class="grid-2">
       <div class="card aud-card">
         <span class="tag">Start something</span>
         <h3>Launch automation processes within your business</h3>
-        <p>You can see the demand for AI and automation — you just don't know where to start and how to integrate it with your existing systems. We give you the toolkit, the know-how and the backup to serve clients with confidence.</p>
+        <p>You can see the demand for smarter processes and automation — you just don't know where to start and how to integrate it with your existing systems. We give you the toolkit, the know-how and the backup to integrate it with confidence.</p>
         <ul>
-          <li>Ready-to-integrate AI & automation solutions within your operations</li>
-          <li>Plain-English training — no coding background needed</li>
+          <li>Practical tools that take the busywork off your plate</li>
+          <li>Plain-English training — no specialist skills needed</li>
           <li>Ongoing support so you're never stuck on your own</li>
         </ul>
       </div>
       <div class="card aud-card">
         <span class="tag">Save your time</span>
         <h3>Automate tasks in your own business</h3>
-        <p>Tools like ChatGPT and Claude are great, but we integrate AI into your work and your processes in a safe and controlled way. These systems quietly handle the repetitive work so your week belongs to you again.</p>
+        <p>We integrate tools and apps that work with your existing systems in a safe and controlled way. These systems handle the repetitive work so your week belongs to you again.</p>
         <ul>
           <li>Win back hours every week from admin and follow-ups</li>
           <li>Works with the tools you already use — nothing to relearn</li>
@@ -432,18 +435,18 @@
     <div class="grid-4">
       <div class="card svc-card">
         <div class="svc-icon">◧</div>
-        <h3>Data you can actually use</h3>
-        <p>Your numbers, turned into plain-English answers: what's selling, what's slipping, and what to do next. No spreadsheets required.</p>
+        <h3>Data you actually use — simpler than ever</h3>
+        <p>Your numbers, turned into plain-English answers: what's selling, what's slipping, and what to do next. No additional spreadsheets. No extra staff required.</p>
       </div>
       <div class="card svc-card">
         <div class="svc-icon">◈</div>
         <h3>Systems that work for you</h3>
-        <p>The system we build are digital team members that answer enquiries, chase payments, confirm bookings and prepare quotes — around the clock, without complaint.</p>
+        <p>The systems we build include digital team members that answer enquiries, prepare quotes, create invoices, chase payments and confirm bookings — around the clock, without complaint.</p>
       </div>
       <div class="card svc-card">
         <div class="svc-icon">⚙</div>
-        <h3>Automation, set up for you</h3>
-        <p>We connect the tools you already have so information flows on its own — from enquiry to invoice — with nothing retyped twice.</p>
+        <h3>Automation set up for you the way you want it</h3>
+        <p>We connect the tools you already have, so your information flows on its own — from enquiry to invoice — with nothing retyped.</p>
       </div>
       <div class="card svc-card">
         <div class="svc-icon">✦</div>
@@ -458,7 +461,7 @@
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">How it works</span>
-      <h2>From first chat to time saved, in three steps</h2>
+      <h2>From first chat to time saved in three steps</h2>
       <p>You never need to touch the technology unless you want to.</p>
     </div>
     <div class="grid-3">
@@ -469,13 +472,13 @@
       </div>
       <div class="card step">
         <div class="num">2</div>
-        <h3>Design</h3>
-        <p>We map the repetitive work and build the system to handle it using your existing tools. Everyting is tested with you before anything goes live. We will also advise on alternative approaches.</p>
+        <h3>Design, develop and test</h3>
+        <p>We map the system you want and build it with you before anything goes live. We will also advise on alternative approaches.</p>
       </div>
       <div class="card step">
         <div class="num">3</div>
         <h3>Run and grow</h3>
-        <p>You're able to get to work and see the results. We can add more as you grow — or we will show to.</p>
+        <p>You're able to get to work and see the results. We can add more as you grow — or show you what's possible next.</p>
       </div>
     </div>
   </div>
@@ -490,29 +493,33 @@
     </div>
     <div class="grid-2">
       <div class="card aud-card price-card price-card-featured">
-        <span class="tag">Standard</span>
+        <span class="tag">Standard^</span>
         <h3>One-off setup</h3>
-        <p>Get your first agents live with a fixed, upfront implementation cost.</p>
-        <div class="price">$XX<span>&nbsp;/ setup - Figures are placeholders.</span></div>
+        <p>Get your first system built with a fixed cost.</p>
+        <div class="price">$7,500<span>&nbsp;/ implementation</span></div>
         <ul>
-          <li>One to two AI agents configured for your business</li>
-          <li>Designed to connect to the tools you already use</li>
+          <li>One or two automation pipelines configured for your business</li>
+          <li>Designed, built and implemented with the tools you already use and trust</li>
           <li>Two weeks of tuning and service included</li>
+          <li class="footnote">^Standard price assumes up to 50 hours of work and 4gb of secure cloud storage</li>
         </ul>
         <a class="btn btn-primary" href="#contact">Get started</a>
       </div>
       <div class="card aud-card price-card">
-        <span class="tag">Ongoing subscription</span>
+        <span class="tag">Ongoing subscription^^</span>
         <h3>Monthly support</h3>
         <p>Keep automation designed, running, monitored and improving over time.</p>
-        <div class="price">$XX<span>&nbsp;/ month - Figures are placeholders.</span></div>
+        <div class="price">$400<span>&nbsp;/ month</span></div>
         <ul>
+          <li>Maximum of 5 automation pipelines configured for your business</li>
           <li>Design, development, test and implement</li>
+          <li>4gb of secure cloud storage</li>
           <li>Monitoring and fixes</li>
-          <li>New automations added as you grow</li>
+          <li>New automations added as your system grows</li>
           <li>Priority service support</li>
+          <li class="footnote">^^Monthly price assumes up to 10 hours of work</li>
         </ul>
-        <a class="btn btn-ghost" href="#contact">Talk to us</a>
+        <a class="btn btn-ghost" href="#contact">Talk to us^^</a>
       </div>
     </div>
   </div>
@@ -526,8 +533,8 @@
     <div class="about">
       <span class="eyebrow">About us</span>
       <h2 style="font-size: clamp(28px, 3.6vw, 40px);">Big-business capability, small-business scale</h2>
-      <p><b>Emrld AnalytIQ is an Australian ICT and data company.</b> We have a simple belief: the power of AI and automation shouldn't be reserved for large companies with dedictated IT departments.</p>
-      <p>We work with SMEs to leverage data and AI agents easing the pressure of every day activities that a handful of people (or one person) is doing. 
+      <p><b>Emrld AnalytIQ is an Australian ICT and data company.</b> We have a simple belief: the power of AI and automation shouldn't be reserved for large companies with dedicated IT departments.</p>
+      <p>We work with SMEs to leverage data and AI agents easing the pressure of everyday activities that a handful of people (or one person) is doing.</p>
       <p>Our clients are experts in their field, but not IT, and so they work with us for a solution to be set up and built reliably by people who are.</p>
       <p>Like the connected nodes in our logo, we believe the value is in the links — between your tools, your data and your day.</p>
     </div>
@@ -538,7 +545,7 @@
   <div class="wrap">
     <div class="contact-card">
       <span class="eyebrow">Contact us</span>
-      <h2>Curious what automation could do for you?</h2>
+      <h2>Curious about what we can do for you?</h2>
       <p>Tell us a little about your business, or the business you want to start, and we'll come back to you with concepts for your business and industry.</p>
       <div class="contact-ways">
         <a class="btn btn-primary" href="mailto:contact@emrldanalytiq.com.au">Email us</a>
